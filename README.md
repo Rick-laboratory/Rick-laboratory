@@ -68,4 +68,4 @@ I build systems software, desktop tools, and experiments that get close to the m
 
 ---
 
-<sub><b>Solus Primus</b> · Software developer in Germany.<br>For project questions, open an issue in the relevant repository. For a conversation, find me on <a href="https://www.linkedin.com/in/rick-armbruster-721600223/">LinkedIn</a>.</sub>
+<sub><b>Solus Primus</b> · Software developer in Germany.<br>
