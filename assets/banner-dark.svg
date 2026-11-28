@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">Rick's Laboratory — Closer to the metal.</title>
-  <desc id="desc">Systems software, tools, and experiments by Rick Armbruster. A layered circuit drawing represents building from the foundations up.</desc>
+  <desc id="desc">Systems software, tools, and experiments by SolusPrimus. A layered circuit drawing represents building from the foundations up.</desc>
   <defs>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#26393d"/></pattern>
   </defs>
