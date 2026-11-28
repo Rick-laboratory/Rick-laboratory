@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="420" viewBox="0 0 680 420" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">Rick's Laboratory — Closer to the metal.</title>
-  <desc id="desc">Systems software, tools, and experiments by Rick Armbruster.</desc>
+  <desc id="desc">Systems software, tools, and experiments by SolusPrimus.</desc>
   <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#26393d"/></pattern></defs>
   <rect width="680" height="420" rx="16" fill="#111c20"/>
   <rect x="388" y="16" width="276" height="388" fill="url(#grid)"/>
