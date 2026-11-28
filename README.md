@@ -1,9 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/banner-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/banner-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Rick's Laboratory — Closer to the metal. Systems software, tools, and experiments by Rick Armbruster.">
-</picture>
 
 ### Hi, I'm Rick.
 
